@@ -1,0 +1,16 @@
+# Rebuilt inside the image
+node_modules
+.next
+*.tsbuildinfo
+
+# Secrets and local config: the image gets its settings from the environment
+.env*
+!.env.example
+
+# Not needed to build or run the UI
+.git
+.vscode
+*.log
+.DS_Store
+Dockerfile
+.dockerignore

@@ -1,0 +1,3 @@
+export const FREE_DELIVERY_THRESHOLD = 7500;
+
+export const UNDER_3K_MAX_PRICE = 2999;
